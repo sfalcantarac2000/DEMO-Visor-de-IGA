@@ -1,0 +1,328 @@
+{
+  "id": "uf1",
+  "name": "Unidad Fiscalizable 1",
+  "status": "En Operación",
+  "igas": [
+    {
+      "name": "DIA",
+      "year": "2016",
+      "items": {
+        "Producción": "Minerales auríferos",
+        "Fecha de aprobación": "10/08/2016",
+        "Gestión de efluentes domésticos": "Tratamiento en pozo séptico de doble cámara con sedimentación y decantación.",
+        "Gestión de efluentes industriales": "No se generan efluentes industriales.",
+        "Informe Técnico": "INFORME TÉCNICO 1098-2016-MINAGRI-DVDIAR-DGAA",
+        "Objetivo": "Instrumento primigenio",
+        "Programa de monitoreo ambiental": {
+          "text": "Primigenio",
+          "link": "/files/uf1/monitoreo/dia-monitoreo-uf1.pdf"
+        },
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    },
+    {
+      "name": "MDIA",
+      "year": "2020",
+      "items": {
+        "Producción": "Polimetálicos",
+        "Fecha de aprobación": "17/12/2020",
+        "Gestión de efluentes domésticos": "Dispuestos en pozo séptico",
+        "Gestión de efluentes industriales": "No se generará",
+        "Informe Técnico": "INFORME TÉCNICO 0100-2020-MINAGRI-DVDIAR-DGAA",
+        "Objetivo": "Construcción de Packing (Planta empacadoras frutas frescas)",
+        "Programa de monitoreo ambiental": "Se mantiene el mismo del DIA",
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    },
+    {
+      "name": "2°MDIA",
+      "year": "2023",
+      "items": {
+        "Producción": "Minerales auríferos",
+        "Fecha de aprobación": "16/03/2023",
+        "Gestión de efluentes domésticos": "Se cuenta con baños químicos de la empresa Viamérica S.A.C quien estará a cargo de mantenimiento",
+        "Gestión de efluentes industriales": "Los efluentes industriales generados en la planta empacadora en un inicio serán transportados por un EO-RS para su disposición final.",
+        "Informe Técnico": "INFORME TÉCNICO 0033-2023-MIDAGRI-DVDAFIR-DGAAA-DGAA-ARF",
+        "Objetivo": "Ampliación de packing e incorporación de nuevas líneas  \nConstrucción de Packing Espárrago",
+        "Programa de monitoreo ambiental": "Se mantiene el mismo del DIA",
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    },
+    {
+      "name": "ADIA",
+      "year": "2023",
+      "items": {
+        "Producción": "Minerales auríferos",
+        "Fecha de aprobación": "04/08/2023",
+        "Gestión de efluentes domésticos": "Tratas en la PTARD y posterior reuso en áreas verdes",
+        "Gestión de efluentes industriales": "Los efluentes industriales generados en la planta empacadora en un inicio serán transportados por un EO-RS para su disposición final (Se mantiene la 2°M-DIA).",
+        "Informe Técnico": "INFORME TÉCNICO 0090-2023-MIDAGRI-DVDAFIR-DGAAA-DGAA-ARF",
+        "Objetivo": "Implementar PTARD",
+        "Programa de monitoreo ambiental": {
+          "text": "Se añade monitoreo meteorología y biológico.",
+          "link": "/files/uf1/monitoreo/a-dia-monitoreo-uf1.pdf"
+        },
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    },
+    {
+      "name": "PAD",
+      "year": "2026",
+      "items": {
+        "Producción": "Polimetálicos",
+        "Fecha de aprobación": "09/04/2026",
+        "Gestión de efluentes domésticos": "PTARD",
+        "Gestión de efluentes industriales": "EORS autorizada",
+        "Informe Técnico": "INFORME 00013-2026-MIDAGRI-DVDAFIR/DGAAA-DGAA-FPCH",
+        "Objetivo": "Certificar la construcción y/o ampliación de PTARD, Housing, Almacén de residuos peligrosos y envases vacíos, PTAP, FIPE, Área de maquinaria, Área de almacén y cambio de cultivo a arándano",
+        "Programa de monitoreo ambiental": {
+          "text": "Se añade puntos de monitoreo PTAP y PTARD.",
+          "link": "/files/uf1/monitoreo/pad-monitoreo-uf1.pdf"
+        },
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    }
+  ],
+  "componentes": {
+    "columns": [
+      "<strong>DIA</strong>",
+      "<strong>M-DIA</strong>",
+      "<strong>2 M-DIA</strong>",
+      "<strong>A-DIA</strong>",
+      "<strong>PAD</strong>"
+    ],
+    "data": [
+      {
+        "<strong>DIA</strong>": "Campamento",
+        "<strong>M-DIA</strong>": "Almacén temporal de materiales.",
+        "<strong>2 M-DIA</strong>": "<u><strong>Cultivo</strong></u>",
+        "<strong>A-DIA</strong>": "Oficinas",
+        "<strong>PAD</strong>": "Ampliación de PTARD"
+      },
+      {
+        "<strong>DIA</strong>": "Oficinas administrativas",
+        "<strong>M-DIA</strong>": "Almacén de servicios",
+        "<strong>2 M-DIA</strong>": "Uva",
+        "<strong>A-DIA</strong>": "Almacén",
+        "<strong>PAD</strong>": "Ampliación  Housing"
+      },
+      {
+        "<strong>DIA</strong>": "Comedor",
+        "<strong>M-DIA</strong>": "Almacén de residuos solidos",
+        "<strong>2 M-DIA</strong>": "Palto",
+        "<strong>A-DIA</strong>": "Housing",
+        "<strong>PAD</strong>": "Reubicación de Almacén de residuos peligrosos y envases vacíos"
+      },
+      {
+        "<strong>DIA</strong>": "Área de mantenimiento",
+        "<strong>M-DIA</strong>": "Vías internas",
+        "<strong>2 M-DIA</strong>": "Arándano",
+        "<strong>A-DIA</strong>": "Reservorios (03)",
+        "<strong>PAD</strong>": "PTAP"
+      },
+      {
+        "<strong>DIA</strong>": "Reservorios (03)",
+        "<strong>M-DIA</strong>": "Áreas libres",
+        "<strong>2 M-DIA</strong>": "Espárragos",
+        "<strong>A-DIA</strong>": "Patio de maquinarias",
+        "<strong>PAD</strong>": "FIPE"
+      },
+      {
+        "<strong>DIA</strong>": "Hidrante",
+        "<strong>M-DIA</strong>": "Infraestructura de riego",
+        "<strong>2 M-DIA</strong>": "<u><strong>Packing Uva y arándano</strong></u>",
+        "<strong>A-DIA</strong>": "Áreas de filtrado (03)",
+        "<strong>PAD</strong>": "Área de maquinaria"
+      },
+      {
+        "<strong>DIA</strong>": "Almacén de fertilizantes (03)",
+        "<strong>M-DIA</strong>": "Área de filtrado o Área de servidumbre de drenaje superficial",
+        "<strong>2 M-DIA</strong>": "Cámara y túneles de producto terminado",
+        "<strong>A-DIA</strong>": "Área de mantenimiento de maquinarias",
+        "<strong>PAD</strong>": "Área de almacén"
+      },
+      {
+        "<strong>DIA</strong>": "Infraestructura de riego",
+        "<strong>M-DIA</strong>": "<u><strong>Cultivo</strong></u>",
+        "<strong>2 M-DIA</strong>": "Cámaras y túneles de materia prima, nave 2",
+        "<strong>A-DIA</strong>": "Infraestructura de riego",
+        "<strong>PAD</strong>": "Cambio de cultivo a Arándano"
+      },
+      {
+        "<strong>DIA</strong>": "Caseta de riego",
+        "<strong>M-DIA</strong>": "Espárragos",
+        "<strong>2 M-DIA</strong>": "Gasificados",
+        "<strong>A-DIA</strong>": "Vías internas",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "Sistema de riego tecnificado",
+        "<strong>M-DIA</strong>": "Uva",
+        "<strong>2 M-DIA</strong>": "SADEMA",
+        "<strong>A-DIA</strong>": "Almacén de residuos sólidos",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "<u><strong>Cultivo</strong></u>",
+        "<strong>M-DIA</strong>": "Arándanos",
+        "<strong>2 M-DIA</strong>": "Sala de proceso 3",
+        "<strong>A-DIA</strong>": "Almacén de residuos peligrosos y envases vacíos.",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "Espárragos",
+        "<strong>M-DIA</strong>": "<u><strong>Packing</strong></u>",
+        "<strong>2 M-DIA</strong>": "Cámaras y túneles de materia prima, nave 3",
+        "<strong>A-DIA</strong>": "<u><strong>Cultivo</strong></u>",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "Arándanos",
+        "<strong>M-DIA</strong>": "Nave climatizada",
+        "<strong>2 M-DIA</strong>": "Despacho 2",
+        "<strong>A-DIA</strong>": "Espárragos",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "Uvas",
+        "<strong>M-DIA</strong>": "Zona de túneles y cámaras",
+        "<strong>2 M-DIA</strong>": "<u><strong>Packing de espárrago</strong></u>",
+        "<strong>A-DIA</strong>": "Arándano",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "Zona de recepción",
+        "<strong>2 M-DIA</strong>": "Hidrocoolers de materia prima",
+        "<strong>A-DIA</strong>": "Palto",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "Almacén de materiales",
+        "<strong>2 M-DIA</strong>": "Cámara de materia prima",
+        "<strong>A-DIA</strong>": "Uva",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "Servicios higiénicos",
+        "<strong>2 M-DIA</strong>": "Ampliación de sala de proceso",
+        "<strong>A-DIA</strong>": "<u><strong>Packing Uva y arándano</strong></u>",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "Comedor",
+        "<strong>2 M-DIA</strong>": "Hidrocoolers de producto terminado",
+        "<strong>A-DIA</strong>": "Cámara y túneles de producto terminado",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "Oficinas producción y SENASA.",
+        "<strong>2 M-DIA</strong>": "Cámara de producto especial.",
+        "<strong>A-DIA</strong>": "Cámaras y túneles de materia prima, nave 2",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>2 M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "Gasificados",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>2 M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "SADEMA",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>2 M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "Sala de proceso 3",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>2 M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "Cámaras y túneles de materia prima, nave 3",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>2 M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "Despacho 2",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>2 M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<u><strong>Packing de espárrago</strong></u>",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>2 M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "Hidrocoolers de materia prima",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>2 M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "Cámara de materia prima",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>2 M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "Ampliación de sala de proceso",
+        "<strong>PAD</strong>": ""
+      }
+    ]
+  },
+  "mapa": {
+    "perimetro": "/files/uf1/kmz/uf1-perimetro.kmz",
+    "layers": [
+      {
+        "id": "DIA",
+        "name": "DIA - 2016",
+        "color": "#ef4444",
+        "url": "/files/uf1/kmz/dia-componentes.kmz"
+      },
+      {
+        "id": "MDIA",
+        "name": "M-DIA",
+        "color": "#10b981",
+        "url": "/files/uf1/kmz/m-dia.kmz"
+      },
+      {
+        "id": "2MDIA",
+        "name": "2 M-DIA",
+        "color": "#3b82f6",
+        "url": "/files/uf1/kmz/2m-dia.kmz"
+      },
+      {
+        "id": "ADIA",
+        "name": "A-DIA",
+        "color": "#f59e0b",
+        "url": "/files/uf1/kmz/a-dia.kmz"
+      },
+      {
+        "id": "PAD",
+        "name": "PAD",
+        "color": "#8b5cf6",
+        "url": "/files/uf1/kmz/pad.kmz"
+      }
+    ]
+  }
+}

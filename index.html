@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="es" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de instrumentos de gestión ambiental | DEMO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        border: "hsl(var(--border))",
+                        input: "hsl(var(--input))",
+                        ring: "hsl(var(--ring))",
+                        background: "hsl(var(--background))",
+                        foreground: "hsl(var(--foreground))",
+                        primary: { DEFAULT: "hsl(var(--primary))", foreground: "hsl(var(--primary-foreground))" },
+                        secondary: { DEFAULT: "hsl(var(--secondary))", foreground: "hsl(var(--secondary-foreground))" },
+                        destructive: { DEFAULT: "hsl(var(--destructive))", foreground: "hsl(var(--destructive-foreground))" },
+                        muted: { DEFAULT: "hsl(var(--muted))", foreground: "hsl(var(--muted-foreground))" },
+                        accent: { DEFAULT: "hsl(var(--accent))", foreground: "hsl(var(--accent-foreground))" },
+                        popover: { DEFAULT: "hsl(var(--popover))", foreground: "hsl(var(--popover-foreground))" },
+                        card: { DEFAULT: "hsl(var(--card))", foreground: "hsl(var(--card-foreground))" },
+                    },
+                    borderRadius: {
+                        lg: "var(--radius)",
+                        md: "calc(var(--radius) - 2px)",
+                        sm: "calc(var(--radius) - 4px)",
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            :root {
+                /* Paleta Sector Minero: Amarillo Dorado - Ámbar - Naranja */
+                --background: 40 35% 97%;
+                --foreground: 26 28% 13%;
+                --card: 0 0% 100%;
+                --card-foreground: 26 28% 13%;
+                --popover: 0 0% 100%;
+                --popover-foreground: 26 28% 13%;
+
+                --primary: 30 92% 45%;
+                --primary-foreground: 45 100% 98%;
+
+                --secondary: 44 96% 89%;
+                --secondary-foreground: 25 88% 30%;
+
+                --muted: 38 25% 92%;
+                --muted-foreground: 28 16% 42%;
+
+                --accent: 40 94% 85%;
+                --accent-foreground: 24 90% 34%;
+
+                --destructive: 0 84% 55%;
+                --destructive-foreground: 0 0% 98%;
+
+                --border: 36 30% 84%;
+                --input: 36 30% 84%;
+                --ring: 30 92% 45%;
+                --radius: 1rem;
+            }
+
+            .dark {
+                --background: 24 18% 8%;
+                --foreground: 42 30% 96%;
+                --card: 24 16% 12%;
+                --card-foreground: 42 30% 96%;
+                --popover: 24 16% 12%;
+                --popover-foreground: 42 30% 96%;
+
+                --primary: 38 94% 52%;
+                --primary-foreground: 24 45% 10%;
+
+                --secondary: 32 45% 18%;
+                --secondary-foreground: 45 96% 85%;
+
+                --muted: 24 14% 16%;
+                --muted-foreground: 35 16% 65%;
+
+                --accent: 32 50% 22%;
+                --accent-foreground: 42 96% 68%;
+
+                --destructive: 0 62% 45%;
+                --destructive-foreground: 0 0% 98%;
+
+                --border: 28 18% 22%;
+                --input: 28 18% 22%;
+                --ring: 38 94% 52%;
+            }
+
+            * { @apply border-border; }
+            body { @apply bg-background text-foreground antialiased transition-colors duration-500 overflow-x-hidden; }
+            h1, h2, h3, h4, h5, h6 { @apply font-heading tracking-tight; }
+        }
+
+        .glass-panel {
+            @apply bg-card/75 backdrop-blur-2xl border border-amber-200/60 dark:border-amber-500/15 shadow-[0_8px_30px_rgb(217,119,6,0.06)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.35)];
+        }
+
+        .mining-gradient {
+            background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
+        }
+
+        .timeline-node { @apply relative flex flex-col items-center cursor-pointer transition-all duration-300 hover:-translate-y-1; }
+        .timeline-node::before {
+            content: '';
+            @apply absolute top-[30px] w-12 h-12 rounded-full bg-primary/15 dark:bg-primary/20 scale-0 transition-transform duration-500 ease-out z-0;
+        }
+        .timeline-node.active::before { @apply scale-100; }
+        .timeline-node .point { @apply w-4 h-4 rounded-full bg-background border-2 border-primary/60 relative z-10 transition-all duration-300; }
+        .timeline-node.active .point { @apply w-5 h-5 bg-primary border-primary ring-4 ring-primary/25; }
+
+        .lot-card { @apply relative flex flex-col items-center justify-center p-6 gap-3 rounded-2xl border border-border bg-card shadow-sm transition-all duration-300 hover:shadow-lg hover:shadow-amber-500/10 hover:border-amber-400/60 hover:-translate-y-1 cursor-pointer overflow-hidden; }
+        .lot-card::after {
+            content: '';
+            @apply absolute bottom-0 left-1/2 -translate-x-1/2 w-0 h-1 bg-gradient-to-r from-amber-400 via-orange-500 to-amber-600 transition-all duration-300;
+        }
+        .lot-card:hover::after { @apply w-1/2; }
+        .lot-card.expanded { @apply ring-2 ring-primary bg-primary/5 border-primary/40; }
+        .lot-card.expanded::after { @apply w-full; }
+
+        .lot-icon-box { @apply w-12 h-12 rounded-full bg-secondary flex items-center justify-center text-primary transition-all duration-300 group-hover:bg-gradient-to-br group-hover:from-amber-400 group-hover:to-orange-600 group-hover:text-white; }
+        .lot-card.expanded .lot-icon-box { @apply bg-gradient-to-br from-amber-400 to-orange-600 text-white shadow-lg shadow-amber-500/25; }
+
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { @apply bg-muted-foreground/30 rounded-full border-2 border-solid border-transparent bg-clip-padding; }
+        ::-webkit-scrollbar-thumb:hover { @apply bg-muted-foreground/50; }
+
+        .grid-rows-0 { grid-template-rows: 0fr; }
+        .grid-rows-1 { grid-template-rows: 1fr; }
+
+        /* Dialog animations */
+        .dialog-overlay { @apply fixed inset-0 z-50 bg-background/80 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300; }
+        .dialog-overlay.active { @apply opacity-100 pointer-events-auto; }
+        .dialog-content { @apply fixed left-1/2 top-1/2 z-50 w-full -translate-x-1/2 -translate-y-1/2 scale-95 opacity-0 transition-all duration-300 shadow-2xl rounded-2xl border bg-card p-0 flex flex-col overflow-hidden; }
+        .dialog-overlay.active .dialog-content { @apply scale-100 opacity-100; }
+
+        .leaflet-container { font-family: inherit !important; background: hsl(var(--muted)) !important; z-index: 10; }
+        .leaflet-control-zoom a { color: hsl(var(--primary)) !important; border: none !important; }
+        .leaflet-bar { border: 1px solid hsl(var(--border)) !important; border-radius: 0.5rem !important; overflow: hidden; box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1) !important; }
+        #compTable s { text-decoration: line-through; }
+        #compTable u { text-decoration: underline; }
+        #compTable em, #compTable i { font-style: italic; }
+        #compTable strong, #compTable b { font-weight: bold; }
+    </style>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-kmz@1.0.9/dist/leaflet-kmz.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+</head>
+<body class="relative min-h-screen">
+    <!-- Subtle mining ambient glow -->
+    <div class="pointer-events-none fixed inset-x-0 top-0 -z-10 h-72 bg-gradient-to-b from-amber-400/15 via-orange-400/5 to-transparent dark:from-amber-500/10 dark:via-orange-600/5"></div>
+
+    <header class="sticky top-0 z-40 w-full border-b bg-background/80 backdrop-blur-xl">
+        <div class="container mx-auto px-4 md:px-8 h-16 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+                <div class="w-9 h-9 rounded-lg mining-gradient flex items-center justify-center text-white shadow-md shadow-amber-500/25 shrink-0">
+                    <i data-lucide="mountain" class="w-5 h-5"></i>
+                </div>
+                <h1 class="text-sm md:text-base font-bold truncate">Gestor de instrumentos de gestión ambiental</h1>
+                <span class="px-2.5 py-0.5 rounded-full bg-gradient-to-r from-amber-400/25 to-orange-500/25 border border-amber-500/30 text-amber-800 dark:text-amber-300 text-[10px] font-bold uppercase tracking-wider shrink-0">DEMO</span>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+                <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary text-secondary-foreground text-[11px] font-semibold">
+                    <i data-lucide="hard-hat" class="w-3.5 h-3.5"></i>
+                    Sector Minero
+                </span>
+                <button id="themeToggle" class="p-2 rounded-full hover:bg-muted text-muted-foreground transition-colors" title="Cambiar tema">
+                    <i data-lucide="moon" class="w-5 h-5 dark:hidden"></i>
+                    <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 md:px-8 py-8 max-w-7xl">
+        <div class="text-center space-y-3 mb-9">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/25 text-amber-700 dark:text-amber-300 text-xs font-semibold">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+                Plataforma de Gestión Ambiental Minera
+            </div>
+            <h2 class="text-3xl md:text-4xl font-extrabold text-foreground">Gestor de instrumentos de gestión ambiental</h2>
+            <p class="text-muted-foreground text-sm max-w-3xl mx-auto">
+                Explora la línea de tiempo, programas de monitoreo y componentes aprobados de las unidades fiscalizables. Selecciona una unidad para visualizar su historial.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 lg:gap-6" id="lotsGrid">
+            <button class="lot-card group" data-lot="uf1">
+                <div class="lot-icon-box"><i data-lucide="mountain" class="w-6 h-6"></i></div>
+                <span class="font-bold text-base">Unidad Fiscalizable 1</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 bg-secondary text-secondary-foreground rounded-full">En Operación</span>
+            </button>
+            <button class="lot-card group" data-lot="uf2">
+                <div class="lot-icon-box"><i data-lucide="mountain" class="w-6 h-6"></i></div>
+                <span class="font-bold text-base">Unidad Fiscalizable 2</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 bg-secondary text-secondary-foreground rounded-full">En Operación</span>
+            </button>
+            <button class="lot-card group" data-lot="uf3">
+                <div class="lot-icon-box"><i data-lucide="mountain" class="w-6 h-6"></i></div>
+                <span class="font-bold text-base">Unidad Fiscalizable 3</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 bg-secondary text-secondary-foreground rounded-full">En Operación</span>
+            </button>
+            <button class="lot-card group" data-lot="uf4">
+                <div class="lot-icon-box"><i data-lucide="mountain" class="w-6 h-6"></i></div>
+                <span class="font-bold text-base">Unidad Fiscalizable 4</span>
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 bg-secondary text-secondary-foreground rounded-full">En Operación</span>
+            </button>
+        </div>
+
+        <div class="mt-8">
+            <div id="panel-lote" class="grid grid-rows-0 transition-all duration-500 ease-in-out opacity-0">
+                <div class="overflow-hidden">
+                    <div class="glass-panel rounded-2xl p-4 md:p-6 mt-3 relative">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 gap-3 border-b pb-4">
+                            <div>
+                                <h3 class="text-2xl font-bold">Línea de tiempo - <span id="loteNameTitle" class="text-primary"></span></h3>
+                                <p class="text-muted-foreground mt-1 text-sm">Haz clic en un hito para ver los detalles del instrumento ambiental.</p>
+                            </div>
+
+                            <div class="flex flex-wrap items-center gap-3 mt-4 md:mt-0">
+                                <!-- Sección Otros Documentos: Inactiva con tooltip en hover -->
+                                <div class="relative group inline-flex" title="Aquí se cargarán los demás títulos habilitantes">
+                                    <button
+                                        type="button"
+                                        aria-disabled="true"
+                                        tabindex="0"
+                                        class="inline-flex items-center justify-center rounded-lg text-sm font-semibold bg-muted text-muted-foreground h-10 px-5 py-2 gap-2 border border-border/80 opacity-65 cursor-not-allowed select-none"
+                                    >
+                                        <i data-lucide="lock" class="w-4 h-4"></i>
+                                        Otros documentos
+                                    </button>
+                                    <div
+                                        role="tooltip"
+                                        class="pointer-events-none opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-all duration-200 absolute bottom-full left-1/2 -translate-x-1/2 mb-2.5 z-50 w-max max-w-xs px-3.5 py-2 rounded-lg bg-foreground text-background text-xs font-medium shadow-xl text-center"
+                                    >
+                                        Aquí se cargarán los demás títulos habilitantes
+                                        <div class="absolute top-full left-1/2 -translate-x-1/2 border-4 border-transparent border-t-foreground"></div>
+                                    </div>
+                                </div>
+
+                                <button id="btnComponentesModal" onclick="openComponentesModal()" class="inline-flex items-center justify-center rounded-lg text-sm font-semibold transition-all mining-gradient text-white hover:brightness-110 h-10 px-5 py-2 gap-2 shadow-md shadow-amber-500/25">
+                                    <i id="btnComponentesIcon" data-lucide="layers" class="w-4 h-4"></i>
+                                    <span id="btnComponentesText">Componentes Aprobados</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="relative py-4 px-2 overflow-x-auto">
+                            <div id="loteSkeleton" class="flex w-full justify-between items-center relative min-w-[600px] animate-pulse">
+                                <div class="absolute top-[38px] left-0 w-full h-[2px] bg-muted"></div>
+                                <div class="flex flex-col items-center gap-4 z-10"><div class="w-12 h-5 bg-muted rounded"></div><div class="w-4 h-4 rounded-full bg-muted"></div><div class="w-20 h-4 bg-muted rounded"></div></div>
+                                <div class="flex flex-col items-center gap-4 z-10"><div class="w-12 h-5 bg-muted rounded"></div><div class="w-4 h-4 rounded-full bg-muted"></div><div class="w-20 h-4 bg-muted rounded"></div></div>
+                                <div class="flex flex-col items-center gap-4 z-10"><div class="w-12 h-5 bg-muted rounded"></div><div class="w-4 h-4 rounded-full bg-muted"></div><div class="w-20 h-4 bg-muted rounded"></div></div>
+                            </div>
+
+                            <div id="loteTimeline" class="hidden relative min-w-[600px]">
+                                <div class="absolute top-[37px] left-[5%] w-[90%] h-[2px] bg-border rounded-full overflow-hidden">
+                                    <div class="h-full bg-gradient-to-r from-amber-400 to-orange-600 transition-all duration-700 ease-out" id="timelineProgress" style="width: 0%"></div>
+                                </div>
+                                <div class="relative z-10 flex justify-between items-start" id="loteTimelineNodes"></div>
+                            </div>
+                        </div>
+
+                        <div id="loteIgaDetailsContainer" class="mt-6 relative min-h-[150px]"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal Componentes Aprobados -->
+    <div class="dialog-overlay" id="modalComponentes">
+        <div class="dialog-content max-w-[95vw] h-[90vh] md:max-w-6xl md:h-[82vh]">
+            <div class="flex items-center justify-between px-6 py-4 border-b bg-card">
+                <div class="flex items-center gap-4 flex-wrap">
+                    <h2 class="text-lg font-bold" id="compModalMainTitle">Componentes Aprobados - <span id="loteModalCompTitle" class="text-primary"></span></h2>
+                    <button id="btnExportPDF" onclick="exportTablePDF()" class="inline-flex items-center justify-center rounded-md text-xs font-semibold transition-colors bg-secondary text-secondary-foreground hover:bg-secondary/80 h-8 px-3 gap-1.5 border border-amber-500/20">
+                        <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                        Exportar PDF
+                    </button>
+                </div>
+                <button onclick="closeModal('modalComponentes')" class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-muted text-muted-foreground transition-colors">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div class="flex flex-col md:flex-row flex-1 overflow-hidden bg-background">
+                <div id="compTableContainer" class="w-full md:w-1/2 h-1/2 md:h-full border-b md:border-b-0 md:border-r overflow-y-auto p-4 bg-card">
+                    <table class="w-full text-left text-xs border-collapse" id="compTable">
+                        <thead class="sticky top-0 bg-card z-10 shadow-sm">
+                            <tr id="compTableHead" class="border-b-2 border-primary">
+                                <th class="py-3 px-2 font-bold text-foreground">Cargando...</th>
+                            </tr>
+                        </thead>
+                        <tbody id="compTableBody" class="divide-y divide-border"></tbody>
+                    </table>
+                </div>
+                <div id="compMapContainer" class="w-full md:w-1/2 h-1/2 md:h-full relative">
+                    <div id="map-controls" class="absolute top-4 right-4 z-[400] flex flex-col gap-2"></div>
+                    <div id="map" class="w-full h-full"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Visor de PDF -->
+    <div class="dialog-overlay" style="z-index: 60;" id="modalFile">
+        <div class="dialog-content max-w-5xl h-[85vh]" style="z-index: 60;">
+            <div class="flex items-center justify-between px-6 py-4 border-b bg-card gap-4">
+                <h2 class="text-lg font-bold truncate" id="fileModalTitle">Visor de Documento</h2>
+                <div class="flex items-center gap-2 shrink-0">
+                    <a id="fileModalExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-md bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors">
+                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                        Abrir PDF
+                    </a>
+                    <button onclick="closeModal('modalFile')" class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-muted text-muted-foreground transition-colors">
+                        <i data-lucide="x" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="flex-1 bg-muted p-0 m-0 overflow-hidden" id="fileModalBody"></div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        const themeToggle = document.getElementById('themeToggle');
+        const html = document.documentElement;
+
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            html.classList.add('dark');
+        } else {
+            html.classList.remove('dark');
+        }
+
+        themeToggle.addEventListener('click', () => {
+            html.classList.toggle('dark');
+            localStorage.theme = html.classList.contains('dark') ? 'dark' : 'light';
+        });
+
+        const allBtns = document.querySelectorAll('.lot-card');
+        const allPanels = document.querySelectorAll('[id^="panel-"]');
+        let mapInstance = null;
+        let unitDataCache = {};
+        let currentUnitId = "uf1";
+
+        const unitDisplayNames = {
+            'uf1': 'Unidad Fiscalizable 1',
+            'uf2': 'Unidad Fiscalizable 2',
+            'uf3': 'Unidad Fiscalizable 3',
+            'uf4': 'Unidad Fiscalizable 4'
+        };
+
+        const igaDisplayOrder = [
+            "Fecha de aprobación",
+            "Resolución directoral",
+            "Informe técnico",
+            "Producción",
+            "Objetivo",
+            "Gestión de efluentes domésticos",
+            "Gestión de efluentes industriales",
+            "Programa de monitoreo ambiental"
+        ];
+
+        allBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const unitId = btn.dataset.lot;
+                const panel = document.getElementById('panel-lote');
+                currentUnitId = unitId;
+                const isOpen = btn.classList.contains('expanded');
+
+                allBtns.forEach(b => b.classList.remove('expanded'));
+                allPanels.forEach(p => {
+                    p.classList.remove('grid-rows-1', 'opacity-100');
+                    p.classList.add('grid-rows-0', 'opacity-0');
+                });
+
+                if (!isOpen && panel) {
+                    btn.classList.add('expanded');
+                    panel.classList.remove('grid-rows-0', 'opacity-0');
+                    panel.classList.add('grid-rows-1', 'opacity-100');
+
+                    const displayUnitName = unitDisplayNames[unitId] || unitId.toUpperCase();
+                    document.getElementById('loteNameTitle').innerText = displayUnitName;
+                    document.getElementById('loteModalCompTitle').innerText = displayUnitName;
+
+                    if (!unitDataCache[unitId]) {
+                        loadUnitData(unitId);
+                    } else {
+                        renderTimeline(unitDataCache[unitId].igas);
+                        setTimeout(() => selectTimelineNode(0), 250);
+                    }
+
+                    setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'start' }), 250);
+                }
+            });
+        });
+
+        async function loadUnitData(unitId) {
+            document.getElementById('loteSkeleton').classList.remove('hidden');
+            document.getElementById('loteTimeline').classList.add('hidden');
+
+            try {
+                const res = await fetch(`/data/${unitId}.json`);
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                unitDataCache[unitId] = data;
+                renderTimeline(data.igas);
+            } catch (err) {
+                console.error(err);
+                document.getElementById('loteSkeleton').innerHTML = '<span class="text-destructive font-semibold">Error al cargar los datos de la unidad fiscalizable.</span>';
+            }
+        }
+
+        function renderTimeline(igas) {
+            document.getElementById('loteSkeleton').classList.add('hidden');
+            document.getElementById('loteTimeline').classList.remove('hidden');
+
+            const nodesContainer = document.getElementById('loteTimelineNodes');
+            const detailsContainer = document.getElementById('loteIgaDetailsContainer');
+            nodesContainer.innerHTML = '';
+            detailsContainer.innerHTML = '';
+
+            if (!igas || igas.length === 0) {
+                nodesContainer.innerHTML = '<span class="text-muted-foreground">No se encontraron IGAs registrados.</span>';
+                return;
+            }
+
+            igas.forEach((iga, index) => {
+                let displayDate = iga.year || '----';
+                if (displayDate.includes('00:00:00')) {
+                    const datePart = displayDate.split(' ')[0];
+                    const parts = datePart.split('-');
+                    displayDate = parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : datePart;
+                }
+
+                const node = document.createElement('div');
+                node.className = `timeline-node w-32 ${index === 0 ? 'active' : ''}`;
+                node.onclick = () => selectTimelineNode(index);
+
+                node.innerHTML = `
+                    <div class="text-[11px] font-bold text-primary bg-primary/10 px-3 py-1 rounded-full border border-primary/25 mb-4">${displayDate}</div>
+                    <div class="point shadow-sm"></div>
+                    <div class="mt-4 text-center font-semibold text-[13px] leading-tight px-1 text-foreground">${iga.name}</div>
+                `;
+                nodesContainer.appendChild(node);
+
+                const detail = document.createElement('div');
+                detail.className = `absolute top-0 left-0 w-full transition-all duration-500 transform ${index === 0 ? 'opacity-100 translate-y-0 relative z-10' : 'opacity-0 translate-y-4 pointer-events-none z-0'}`;
+                detail.id = `iga-detail-${index}`;
+
+                let gridHtml = '<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">';
+
+                const keys = Object.keys(iga.items);
+                const orderedKeys = igaDisplayOrder.filter(k => keys.includes(k) || keys.some(ek => ek.toLowerCase() === k.toLowerCase()));
+                keys.forEach(k => {
+                    if (!orderedKeys.some(ok => ok.toLowerCase() === k.toLowerCase())) {
+                        orderedKeys.push(k);
+                    }
+                });
+
+                orderedKeys.forEach(k => {
+                    const actualKey = keys.find(ek => ek.toLowerCase() === k.toLowerCase()) || k;
+                    const value = iga.items[actualKey];
+                    if (!value) return;
+
+                    const isLink = typeof value === 'object' && value !== null && value.link;
+                    const displayValue = isLink ? value.text : value;
+                    const linkHref = isLink ? value.link : null;
+
+                    gridHtml += `
+                        <div class="bg-card/70 backdrop-blur-md p-3.5 rounded-xl border border-border/70 shadow-sm hover:shadow-md hover:border-primary/40 transition-all duration-300 group flex flex-col justify-between">
+                            <div>
+                                <div class="text-[10px] uppercase font-bold text-muted-foreground tracking-wider mb-1.5 flex items-center gap-2">
+                                    <div class="w-1.5 h-1.5 rounded-full bg-primary"></div>
+                                    ${actualKey}
+                                </div>
+                                <div class="text-xs font-medium text-foreground leading-relaxed whitespace-pre-line">${displayValue}</div>
+                            </div>
+                            ${isLink ? `
+                                <button class="mt-3 inline-flex items-center gap-2 text-[11px] font-bold text-primary hover:text-white transition-colors bg-primary/10 hover:bg-primary px-3 py-1.5 rounded-md self-start border border-primary/25" onclick="openFileViewer('${linkHref}', '${actualKey} - ${iga.name}')">
+                                    <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+                                    Ver Documento
+                                </button>
+                            ` : ''}
+                        </div>
+                    `;
+                });
+                gridHtml += '</div>';
+                detail.innerHTML = gridHtml;
+                detailsContainer.appendChild(detail);
+            });
+
+            lucide.createIcons();
+            selectTimelineNode(0);
+        }
+
+        function selectTimelineNode(index) {
+            const nodes = document.querySelectorAll('.timeline-node');
+            const total = nodes.length;
+
+            nodes.forEach((n, i) => n.classList.toggle('active', i === index));
+
+            const progress = total > 1 ? (index / (total - 1)) * 100 : 0;
+            document.getElementById('timelineProgress').style.width = `${progress}%`;
+
+            document.querySelectorAll('[id^="iga-detail-"]').forEach((d, i) => {
+                if (i === index) {
+                    d.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none', 'z-0', 'absolute');
+                    d.classList.add('opacity-100', 'translate-y-0', 'relative', 'z-10');
+                } else {
+                    d.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none', 'z-0', 'absolute');
+                    d.classList.remove('opacity-100', 'translate-y-0', 'relative', 'z-10');
+                }
+            });
+        }
+
+        async function openComponentesModal() {
+            const displayUnitName = unitDisplayNames[currentUnitId] || currentUnitId.toUpperCase();
+            document.getElementById('loteModalCompTitle').innerText = displayUnitName;
+
+            if (!unitDataCache[currentUnitId]) {
+                const res = await fetch(`/data/${currentUnitId}.json`);
+                unitDataCache[currentUnitId] = await res.json();
+            }
+
+            renderComponentesTable(unitDataCache[currentUnitId].componentes);
+            document.getElementById('modalComponentes').classList.add('active');
+            initMap(unitDataCache[currentUnitId].mapa);
+            setTimeout(() => {
+                if (mapInstance) mapInstance.invalidateSize();
+            }, 300);
+        }
+
+        function openFileViewer(filepath, title) {
+            document.getElementById('fileModalTitle').innerText = title;
+            const url = filepath.startsWith('/') ? filepath : '/' + filepath;
+            document.getElementById('fileModalExternalLink').href = url;
+            document.getElementById('fileModalBody').innerHTML = `<iframe src="${url}" class="w-full h-full border-none bg-white"></iframe>`;
+            document.getElementById('modalFile').classList.add('active');
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.remove('active');
+            if (id === 'modalFile') document.getElementById('fileModalBody').innerHTML = '';
+        }
+
+        document.querySelectorAll('.dialog-overlay').forEach(overlay => {
+            overlay.addEventListener('click', (e) => {
+                if (e.target === overlay) {
+                    closeModal(overlay.id);
+                }
+            });
+        });
+
+        function renderComponentesTable(data) {
+            if (!data || !data.columns) {
+                document.getElementById('compTableHead').innerHTML = '<th class="py-3 px-2">Sin datos disponibles</th>';
+                document.getElementById('compTableBody').innerHTML = '';
+                return;
+            }
+
+            document.getElementById('compTableHead').innerHTML = data.columns.map(c =>
+                `<th class="py-3 px-3 font-bold text-primary bg-primary/10 uppercase text-[10px] tracking-wider first:rounded-tl-lg last:rounded-tr-lg border-b border-primary/25">${c}</th>`
+            ).join('');
+
+            document.getElementById('compTableBody').innerHTML = data.data.map((row, i) =>
+                `<tr class="hover:bg-muted/50 transition-colors ${i % 2 === 0 ? 'bg-card' : 'bg-muted/20'}">
+                    ${data.columns.map(c => `<td class="py-2.5 px-3 border-b border-border/50 align-top">${row[c] || ''}</td>`).join('')}
+                </tr>`
+            ).join('');
+        }
+
+        let loadedKmzLayers = {};
+        let perimetroLayer = null;
+
+        function createModernIcon(color) {
+            return L.divIcon({
+                className: 'modern-marker-wrapper',
+                html: `
+                    <div class="relative flex items-center justify-center w-4 h-4">
+                        <div class="absolute inset-0 rounded-full animate-ping opacity-75" style="background-color: ${color}"></div>
+                        <div class="relative rounded-full w-3 h-3 border-2 border-white shadow-sm" style="background-color: ${color}"></div>
+                    </div>
+                `,
+                iconSize: [16, 16],
+                iconAnchor: [8, 8]
+            });
+        }
+
+        function applyModernStyles(layerGroup, color) {
+            layerGroup.eachLayer(function(l) {
+                if (l instanceof L.Marker) {
+                    l.setIcon(createModernIcon(color));
+                } else if (l instanceof L.Polygon || l instanceof L.Polyline) {
+                    l.setStyle({ color: color, weight: 3, opacity: 0.9, fillColor: color, fillOpacity: 0.2 });
+                } else if (l.eachLayer) {
+                    applyModernStyles(l, color);
+                }
+            });
+        }
+
+        function initMap(mapaConfig) {
+            if (!mapInstance) {
+                mapInstance = L.map('map', { zoomControl: false }).setView([-8.0, -79.0], 10);
+                L.control.zoom({ position: 'bottomright' }).addTo(mapInstance);
+                L.tileLayer('https://{s}.google.com/vt/lyrs=y&x={x}&y={y}&z={z}', {
+                    maxZoom: 20,
+                    subdomains: ['mt0', 'mt1', 'mt2', 'mt3'],
+                    attribution: '&copy; Google'
+                }).addTo(mapInstance);
+            }
+
+            setTimeout(() => mapInstance.invalidateSize(), 200);
+
+            for (let id in loadedKmzLayers) {
+                if (mapInstance.hasLayer(loadedKmzLayers[id])) {
+                    mapInstance.removeLayer(loadedKmzLayers[id]);
+                }
+            }
+            loadedKmzLayers = {};
+            if (perimetroLayer && mapInstance.hasLayer(perimetroLayer)) {
+                mapInstance.removeLayer(perimetroLayer);
+            }
+
+            const controls = document.getElementById('map-controls');
+            controls.innerHTML = '';
+
+            if (!mapaConfig) return;
+
+            if (mapaConfig.perimetro) {
+                const perimetroParser = L.kmzLayer();
+                perimetroParser.on('load', function(e) {
+                    perimetroLayer = e.layer;
+                    mapInstance.addLayer(perimetroLayer);
+                    mapInstance.fitBounds(perimetroLayer.getBounds());
+                });
+                perimetroParser.load(mapaConfig.perimetro);
+            }
+
+            const kmzConfigs = mapaConfig.layers || [];
+
+            kmzConfigs.forEach(conf => {
+                const btn = document.createElement('button');
+                btn.className = 'flex items-center gap-2 bg-card text-foreground border border-border shadow-md px-3 py-2 rounded-lg text-[10px] font-bold tracking-wider transition-all hover:-translate-x-1 opacity-100 hover:opacity-100 z-10 relative';
+                btn.innerHTML = `<div class="w-3 h-3 rounded-full shadow-inner" style="background-color: ${conf.color}"></div> ${conf.name}`;
+
+                if (conf.url) {
+                    const parser = L.kmzLayer();
+                    parser.on('load', function(e) {
+                        applyModernStyles(e.layer, conf.color);
+                        loadedKmzLayers[conf.id] = e.layer;
+                        mapInstance.addLayer(e.layer);
+                    });
+                    parser.load(conf.url);
+                }
+
+                btn.onclick = function() {
+                    const isActive = this.classList.contains('opacity-100');
+                    if (isActive) {
+                        this.classList.remove('opacity-100');
+                        this.classList.add('opacity-70');
+                        if (loadedKmzLayers[conf.id]) mapInstance.removeLayer(loadedKmzLayers[conf.id]);
+                    } else {
+                        this.classList.add('opacity-100');
+                        this.classList.remove('opacity-70');
+                        if (loadedKmzLayers[conf.id]) mapInstance.addLayer(loadedKmzLayers[conf.id]);
+                    }
+                };
+
+                controls.appendChild(btn);
+
+                if (conf.subButtons) {
+                    const subContainerWrapper = document.createElement('div');
+                    subContainerWrapper.className = 'ml-5 pl-3 border-l-2 border-border/60 flex flex-col gap-2 my-1 relative';
+
+                    conf.subButtons.forEach(sub => {
+                        const subRow = document.createElement('div');
+                        subRow.className = 'relative flex flex-col gap-2';
+
+                        const subBtn = document.createElement('button');
+                        subBtn.className = 'relative flex items-center justify-between w-full bg-card text-foreground border border-border/80 shadow-sm px-3 py-1.5 rounded-lg text-[9px] font-bold tracking-wider transition-all hover:bg-muted opacity-70';
+
+                        if (sub.children) {
+                            subBtn.innerHTML = `<div class="flex items-center gap-2"><div class="absolute w-3 h-[2px] bg-border/60 -left-3 top-1/2"></div><div class="w-2.5 h-2.5 rounded-full shadow-inner" style="background-color: ${sub.color}"></div> <span class="flex-1 text-left">${sub.name}</span></div> <i data-lucide="chevron-down" class="w-3 h-3 transition-transform duration-300 transform -rotate-90"></i>`;
+
+                            const childrenWrapper = document.createElement('div');
+                            childrenWrapper.className = 'ml-4 pl-3 border-l-2 border-border/40 flex flex-col gap-2 mt-1 relative hidden';
+
+                            subBtn.onclick = function() {
+                                const isActive = this.classList.contains('opacity-100');
+                                const icon = this.querySelector('svg');
+                                if (isActive) {
+                                    this.classList.remove('opacity-100');
+                                    this.classList.add('opacity-70');
+                                    childrenWrapper.classList.add('hidden');
+                                    if (icon) icon.classList.add('-rotate-90');
+                                } else {
+                                    this.classList.add('opacity-100');
+                                    this.classList.remove('opacity-70');
+                                    childrenWrapper.classList.remove('hidden');
+                                    if (icon) icon.classList.remove('-rotate-90');
+                                }
+                            };
+
+                            subRow.appendChild(subBtn);
+
+                            sub.children.forEach(child => {
+                                const childBtn = document.createElement('button');
+                                childBtn.id = `btn-${child.id}`;
+                                childBtn.className = 'relative flex items-center gap-2 bg-card text-foreground border border-border/50 shadow-sm px-2.5 py-1 rounded-md text-[8.5px] font-bold tracking-wider transition-all hover:-translate-x-1 opacity-70 hover:opacity-100';
+                                childBtn.innerHTML = `<div class="absolute w-3 h-[2px] bg-border/40 -left-3 top-1/2"></div><div class="w-2 h-2 rounded-full shadow-inner" style="background-color: ${child.color}"></div> ${child.name}`;
+
+                                if (child.url) {
+                                    const cParser = L.kmzLayer();
+                                    cParser.on('load', function(e) {
+                                        applyModernStyles(e.layer, child.color);
+                                        loadedKmzLayers[child.id] = e.layer;
+                                        if (childBtn.classList.contains('opacity-100')) {
+                                            mapInstance.addLayer(e.layer);
+                                        }
+                                    });
+                                    cParser.load(child.url);
+                                }
+
+                                childBtn.onclick = function() {
+                                    const isActive = this.classList.contains('opacity-100');
+                                    if (isActive) {
+                                        this.classList.remove('opacity-100');
+                                        this.classList.add('opacity-70');
+                                        if (loadedKmzLayers[child.id]) mapInstance.removeLayer(loadedKmzLayers[child.id]);
+                                    } else {
+                                        this.classList.add('opacity-100');
+                                        this.classList.remove('opacity-70');
+                                        if (loadedKmzLayers[child.id]) mapInstance.addLayer(loadedKmzLayers[child.id]);
+                                    }
+                                };
+
+                                childrenWrapper.appendChild(childBtn);
+                            });
+
+                            subRow.appendChild(childrenWrapper);
+                        }
+
+                        subContainerWrapper.appendChild(subRow);
+                    });
+
+                    controls.appendChild(subContainerWrapper);
+                }
+            });
+
+            lucide.createIcons();
+        }
+
+        function exportTablePDF() {
+            const table = document.getElementById('compTable');
+            if (!table) return;
+
+            const headers = [];
+            table.querySelectorAll('thead th').forEach(th => headers.push(th.innerText.trim()));
+
+            const bodyData = [];
+            table.querySelectorAll('tbody tr').forEach(tr => {
+                const row = [];
+                tr.querySelectorAll('td').forEach(td => {
+                    const htmlContent = td.innerHTML || '';
+                    const isBold = /<(strong|b)(\s|>)/i.test(htmlContent);
+                    const isItalic = /<(em|i)(\s|>)/i.test(htmlContent);
+                    const isStrike = /<(s|del|strike)(\s|>)/i.test(htmlContent);
+                    const isUnderline = /<u(\s|>)/i.test(htmlContent);
+
+                    let fStyle = 'normal';
+                    if (isBold && isItalic) fStyle = 'bolditalic';
+                    else if (isBold) fStyle = 'bold';
+                    else if (isItalic) fStyle = 'italic';
+
+                    row.push({
+                        content: td.innerText.trim(),
+                        styles: { fontStyle: fStyle },
+                        isStrike: isStrike,
+                        isUnderline: isUnderline
+                    });
+                });
+                bodyData.push(row);
+            });
+
+            if (!window.jspdf || !window.jspdf.jsPDF) {
+                alert("El exportador PDF no está listo aún. Reintente en un momento.");
+                return;
+            }
+
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF('landscape', 'pt', 'a4');
+
+            const displayUnitName = unitDisplayNames[currentUnitId] || currentUnitId.toUpperCase();
+
+            doc.setFont('helvetica', 'bold');
+            doc.setFontSize(13);
+            doc.setTextColor(180, 83, 9);
+            doc.text(`Gestor de instrumentos de gestión ambiental - ${displayUnitName}`, 40, 32);
+
+            doc.autoTable({
+                head: [headers],
+                body: bodyData,
+                theme: 'plain',
+                styles: { font: 'helvetica', fontSize: 8, textColor: [40, 40, 40], lineColor: [230, 220, 205], lineWidth: { bottom: 0.5 }, cellPadding: 6 },
+                headStyles: { fillColor: [254, 243, 199], textColor: [180, 83, 9], fontStyle: 'bold', lineWidth: { bottom: 1.5 }, lineColor: [217, 119, 6] },
+                alternateRowStyles: { fillColor: [255, 251, 235] },
+                margin: { top: 46, left: 40, right: 40, bottom: 40 },
+                startY: 46,
+                didDrawCell: function(data) {
+                    if (data.section === 'body' && data.cell && data.cell.raw) {
+                        const raw = data.cell.raw;
+                        if ((raw.isStrike || raw.isUnderline) && data.cell.text && data.cell.text.length > 0) {
+                            const cell = data.cell;
+                            const lines = cell.text;
+                            const padL = (typeof cell.padding === 'function') ? cell.padding('left') : (cell.styles && cell.styles.cellPadding) || 6;
+                            const padT = (typeof cell.padding === 'function') ? cell.padding('top') : (cell.styles && cell.styles.cellPadding) || 6;
+                            const fontSize = (cell.styles && cell.styles.fontSize) || 8;
+                            const lineHeight = fontSize * 1.15;
+                            const startX = cell.x + padL;
+
+                            doc.setDrawColor(40, 40, 40);
+                            doc.setLineWidth(0.6);
+
+                            lines.forEach((lineText, idx) => {
+                                const trimmed = lineText.trim();
+                                if (!trimmed) return;
+                                const textWidth = doc.getTextWidth(trimmed);
+
+                                if (raw.isStrike) {
+                                    const strikeY = cell.y + padT + (idx * lineHeight) + (fontSize * 0.55);
+                                    doc.line(startX, strikeY, startX + textWidth, strikeY);
+                                }
+
+                                if (raw.isUnderline) {
+                                    const underlineY = cell.y + padT + (idx * lineHeight) + fontSize + 1;
+                                    doc.line(startX, underlineY, startX + textWidth, underlineY);
+                                }
+                            });
+                        }
+                    }
+                }
+            });
+
+            const fileNameUnit = displayUnitName.replace(/\s+/g, '_');
+            doc.save(`Componentes_${fileNameUnit}.pdf`);
+        }
+    </script>
+</body>
+</html>

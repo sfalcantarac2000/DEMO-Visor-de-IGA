@@ -1,0 +1,200 @@
+{
+  "id": "uf4",
+  "name": "Unidad Fiscalizable 4",
+  "status": "En Operación",
+  "igas": [
+    {
+      "name": "EIA-d",
+      "year": "2017",
+      "items": {
+        "Producción": "Minerales auríferos",
+        "Fecha de aprobación": "06/05/2017",
+        "Gestión de efluentes domésticos": "Se dispondrán en la PTARD y posteriormente se dispondrán en pozos sépticos para su infiltración",
+        "Gestión de efluentes industriales": "-",
+        "Informe Técnico": "Informe 1535-15-MINAGRI-DVDIAR-DGAAA-DGAA",
+        "Objetivo": "Instrumento primigenio",
+        "Programa de monitoreo ambiental": {
+          "text": "Primigenio",
+          "link": "/files/uf4/monitoreo/eia-d-monitoreo.pdf"
+        },
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    },
+    {
+      "name": "AEIA-d",
+      "year": "2023",
+      "items": {
+        "Producción": "Polimetálicos",
+        "Fecha de aprobación": "26/07/2023",
+        "Gestión de efluentes domésticos": "Se implementó una planta de tratamiento de agua residual doméstica, cuyos\nparámetros de efluentes se compararán con el ECA agua categoría 3 del Decreto\nSupremo N° 002-2008-MINAM y se reutilizan para riego de áreas verdes",
+        "Gestión de efluentes industriales": "Al no implementarse planta azucarera no se tiene efluentes industriales",
+        "Informe Técnico": "Informe 00677-2023-SENACE-PE-DEAR",
+        "Objetivo": "Actualización de instrumento",
+        "Programa de monitoreo ambiental": {
+          "text": "Actualización",
+          "link": "/files/uf4/monitoreo/aeia-d-monitoreo.pdf"
+        },
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    }
+  ],
+  "componentes": {
+    "columns": [
+      "<strong>EIA-d</strong>",
+      "<strong>AEIA-d</strong>"
+    ],
+    "data": [
+      {
+        "<strong>EIA-d</strong>": "<strong>Unidad Fiscalizable 4 - Sector Norte</strong>",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Cultivo de Espárrago",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Vías internas",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Infraestructura de riego",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Almacén",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Almacén temporal de materiales",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Áreas libres",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "PTAP",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "PTAR",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Campamento",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Aldeas",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Lavandería",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Guardería",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Posta médica",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Administración",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Cocina",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Caseta de seguridad",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Comedor",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Servicios higiénicos",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Lavavajillas",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Oficinas",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Almacén de fertilizantes",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "<strong>Unidad Fiscalizable 4 - Sector Centro</strong>",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Almacén",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Infraestructura de riego",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Infraestructura de riego",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Vías internas",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Cultivo de Espárrago",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Cultivo de Espárrago",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Cultivo de Palta",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Cultivo de Uva",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Cultivo de Arándanos",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Almacén de envases vacíos de fitosanitarios",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Zona de mantenimiento",
+        "<strong>AEIA-d</strong>": ""
+      },
+      {
+        "<strong>EIA-d</strong>": "Zona de aceite quemado",
+        "<strong>AEIA-d</strong>": ""
+      }
+    ]
+  },
+  "mapa": {
+    "perimetro": "/files/uf4/kmz/uf4-perimetro.kmz",
+    "layers": [
+      {
+        "id": "2017_EIA_d",
+        "name": "2017 EIA-d",
+        "color": "#ef4444",
+        "url": "/files/uf4/kmz/eia-d.kmz"
+      }
+    ]
+  }
+}

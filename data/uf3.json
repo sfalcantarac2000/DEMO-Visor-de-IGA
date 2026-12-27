@@ -1,0 +1,154 @@
+{
+  "id": "uf3",
+  "name": "Unidad Fiscalizable 3",
+  "status": "En Operación",
+  "igas": [
+    {
+      "name": "EIA-sd",
+      "year": "2019",
+      "items": {
+        "Producción": "Minerales auríferos",
+        "Fecha de aprobación": "09/10/2019",
+        "Gestión de efluentes domésticos": "Tratamiento previo al envío en biodigestores",
+        "Gestión de efluentes industriales": "Producto del lavado de los galpones son el¡minadas por evaporación.",
+        "Informe Técnico": "Informe 0046-2019-MINAGRI-DVDIAR-DGAAA-DGAA-ARF",
+        "Objetivo": "Instrumento primigenio",
+        "Programa de monitoreo ambiental": {
+          "text": "Primigenio",
+          "link": "/files/uf3/monitoreo/eia-sd-monitoreo.pdf"
+        },
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    },
+    {
+      "name": "MEIA-sd",
+      "year": "2021",
+      "items": {
+        "Producción": "Minerales auríferos",
+        "Fecha de aprobación": "17/08/2021",
+        "Gestión de efluentes domésticos": "Sistema de biodigestores",
+        "Gestión de efluentes industriales": "Líquidos provenientes del triple lavado a los envases \nde plaguicidas, estos serán almacenados para su posterior disposición a través de \nuna EO-RS",
+        "Informe Técnico": "Informe técnico 0097-2021-MIDAGRI-DVDAFIR-DGAAA-DGAA-ARF",
+        "Objetivo": "B2a: Cambio de uva por maiz. \nB2b: Cambio de uva por maiz, limón y stevia. \nUnidad Fiscalizable 3: Cambio de crianza de aves y cultivo de maiz por cultivo de Arándano",
+        "Programa de monitoreo ambiental": {
+          "text": "Incorporación de monitoreo de meteorología y biológico",
+          "link": "/files/uf3/monitoreo/meia-sd-monitoreo.pdf"
+        },
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    },
+    {
+      "name": "2°MEIA-sd",
+      "year": "2026",
+      "items": {
+        "Producción": "Polimetálicos",
+        "Fecha de aprobación": "23/02/2026",
+        "Gestión de efluentes domésticos": "Almacenamiento en tanque sépticos y disposición final con EORS.",
+        "Gestión de efluentes industriales": "Almacenamiento en tanque sépticos y disposición final con EORS.",
+        "Informe Técnico": "INFORME Nro 00008-2026-MIDAGRI-DVDAFIRDGAAA-DGAA-LATR",
+        "Objetivo": "Construcción de Packing, PTARD, PTAP, pozos tubulares, campamento, almacén de combustibles, almacén central de residuos y cambio de cultivo",
+        "Programa de monitoreo ambiental": {
+          "text": "Incorporación de nuevos puntos por nuevos componentes",
+          "link": "/files/uf3/monitoreo/2meia-sd-monitoreo.pdf"
+        },
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    }
+  ],
+  "componentes": {
+    "columns": [
+      "<strong>EIA-sd</strong>",
+      "<strong>MEIA-sd</strong>",
+      "<strong>2°MEIA-sd</strong>"
+    ],
+    "data": [
+      {
+        "<strong>EIA-sd</strong>": "Zona de estacionamiento",
+        "<strong>MEIA-sd</strong>": "Unidad Fiscalizable 3: Cultivo de arándano y palto",
+        "<strong>2°MEIA-sd</strong>": "Unidad Fiscalizable 3: Cultivo arándano"
+      },
+      {
+        "<strong>EIA-sd</strong>": "Almacén de residuos",
+        "<strong>MEIA-sd</strong>": "B2a: Cultivo de maiz",
+        "<strong>2°MEIA-sd</strong>": "B2a: Cultivo Arándano"
+      },
+      {
+        "<strong>EIA-sd</strong>": "SSHH y duchas residentes",
+        "<strong>MEIA-sd</strong>": "B2b: Cultivo de Stevia, maiz y limón",
+        "<strong>2°MEIA-sd</strong>": "B2b: Cultivo arándano"
+      },
+      {
+        "<strong>EIA-sd</strong>": "Dormitorio residente",
+        "<strong>MEIA-sd</strong>": "Unidad Fiscalizable 3: Reservorio 1, 2 y 3",
+        "<strong>2°MEIA-sd</strong>": "Unidad Fiscalizable 3: Packing"
+      },
+      {
+        "<strong>EIA-sd</strong>": "Cocina - Comedor",
+        "<strong>MEIA-sd</strong>": "Unidad Fiscalizable 3: Pozos tubulares",
+        "<strong>2°MEIA-sd</strong>": "Unidad Fiscalizable 3: Almacén de residuos sólidos"
+      },
+      {
+        "<strong>EIA-sd</strong>": "Caseta de vigilancia",
+        "<strong>MEIA-sd</strong>": "B2b: Almacén de residuos sólidos",
+        "<strong>2°MEIA-sd</strong>": "B2b: Campamento"
+      },
+      {
+        "<strong>EIA-sd</strong>": "Zona Agrícola",
+        "<strong>MEIA-sd</strong>": "B2b: Almacén de agroquímicos",
+        "<strong>2°MEIA-sd</strong>": "B2b: Patio de maniobras"
+      },
+      {
+        "<strong>EIA-sd</strong>": "Zona avícola",
+        "<strong>MEIA-sd</strong>": "B2b: Álmacén de combustible",
+        "<strong>2°MEIA-sd</strong>": "B2b: Almacén de combustible"
+      },
+      {
+        "<strong>EIA-sd</strong>": "Planteles de ave",
+        "<strong>MEIA-sd</strong>": "B2b: Reservorio 4",
+        "<strong>2°MEIA-sd</strong>": ""
+      },
+      {
+        "<strong>EIA-sd</strong>": "Unidad Fiscalizable 3: Cultivo de maiz",
+        "<strong>MEIA-sd</strong>": "B2b: Área de loza de depósito",
+        "<strong>2°MEIA-sd</strong>": ""
+      },
+      {
+        "<strong>EIA-sd</strong>": "B2a: Cultivo de maiz",
+        "<strong>MEIA-sd</strong>": "B2b: Área de mantenimiento de maquinaria",
+        "<strong>2°MEIA-sd</strong>": ""
+      },
+      {
+        "<strong>EIA-sd</strong>": "B2b: Cultivo de uva",
+        "<strong>MEIA-sd</strong>": "B2b: Residencia de trabajadores",
+        "<strong>2°MEIA-sd</strong>": ""
+      },
+      {
+        "<strong>EIA-sd</strong>": "",
+        "<strong>MEIA-sd</strong>": "B2b: Biodigestores",
+        "<strong>2°MEIA-sd</strong>": ""
+      },
+      {
+        "<strong>EIA-sd</strong>": "",
+        "<strong>MEIA-sd</strong>": "B2b: Pozos Tubulares",
+        "<strong>2°MEIA-sd</strong>": ""
+      }
+    ]
+  },
+  "mapa": {
+    "perimetro": "/files/uf3/kmz/uf3-perimetro.kmz",
+    "layers": [
+      {
+        "id": "2021_MEIA_sd",
+        "name": "2021 MEIA-sd",
+        "color": "#ef4444",
+        "url": "/files/uf3/kmz/uf3-meia-sd.kmz"
+      },
+      {
+        "id": "2026_2MEIA_sd",
+        "name": "2026 2°MEIA-sd",
+        "color": "#10b981",
+        "url": "/files/uf3/kmz/2meia-sd.kmz"
+      }
+    ]
+  }
+}

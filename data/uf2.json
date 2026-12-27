@@ -1,0 +1,402 @@
+{
+  "id": "uf2",
+  "name": "Unidad Fiscalizable 2",
+  "status": "En Operación",
+  "igas": [
+    {
+      "name": "DIA",
+      "year": "2016",
+      "items": {
+        "Producción": "Polimetálicos",
+        "Fecha de aprobación": "14/04/2016",
+        "Gestión de efluentes domésticos": "04 pozos sépticos para infiltración. (Se solicitarán autorizaciones de infiltración)",
+        "Gestión de efluentes industriales": "No se menciona.",
+        "Informe Técnico": "Informe técnico 485-2016-MINAGRI-DVDIAR-DGAAA-DGAA",
+        "Objetivo": "Instrumento primigenio",
+        "Programa de monitoreo ambiental": {
+          "text": "Primigenio",
+          "link": "/files/uf2/monitoreo/dia-monitoreo-uf2.pdf"
+        },
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    },
+    {
+      "name": "M-DIA",
+      "year": "2020",
+      "items": {
+        "Producción": "Polimetálicos",
+        "Fecha de aprobación": "22/09/2020",
+        "Gestión de efluentes domésticos": "Pozo séptico (Con autorización de infiltración según DIA)",
+        "Gestión de efluentes industriales": "No se generarán efluentes industriales",
+        "Informe Técnico": "Informe técnico 0060-2020-MINAGRI-DVDIAR-DGAAA-DGAA-CLCC",
+        "Objetivo": "Construcción de packing en Unidad Fiscalizable 2",
+        "Programa de monitoreo ambiental": "Se mantiene el programa de la DIA",
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    },
+    {
+      "name": "A-DIA",
+      "year": "2023",
+      "items": {
+        "Producción": "Minerales auríferos",
+        "Fecha de aprobación": "07/08/2023",
+        "Gestión de efluentes domésticos": "Baños portátiles y propuesta de implementación del sistema de tratamiento adecuado para los efluentes domésticos",
+        "Gestión de efluentes industriales": "Se mantiene lo indicado en la M-DIA (No se generarán efluentes industriales)",
+        "Informe Técnico": "Informe técnico 0053-2023-MIDAGRI-DVDAFIR-DGAAA-DGAA-BCC",
+        "Objetivo": "Inclusión de componentes. (La mayoría fueron cedidos).",
+        "Programa de monitoreo ambiental": {
+          "text": "Actualización",
+          "link": "/files/uf2/monitoreo/a-dia-monitoreo-uf2.pdf"
+        },
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    },
+    {
+      "name": "2M-DIA",
+      "year": "2026",
+      "items": {
+        "Producción": "Minerales auríferos",
+        "Fecha de aprobación": "06/05/2026",
+        "Gestión de efluentes domésticos": "Se gestionarán con baños químicos.",
+        "Gestión de efluentes industriales": "No se generan efluentes industriales peligrosos",
+        "Informe Técnico": "INFORME N° 00027-2026-MIDAGRI-DVDAFIR-DGAAA-DGAA-KAA",
+        "Objetivo": "Exclusión del área y componentes, cambio de cultivo en un área de 6.12 ha e incorporación de áreas auxiliares (Área recreativa, mejoramiento de oficinas, área de valorización y almacén de residuos sólidos)",
+        "Programa de monitoreo ambiental": {
+          "text": "Nuevo programa con puntos reubicados por la exclusión de área",
+          "link": "/files/uf2/monitoreo/2m-dia-monitoreo-uf2.pdf"
+        },
+        "Resolución directoral": "R.D. XX - XXX SENACE-PE-DEAR"
+      }
+    }
+  ],
+  "componentes": {
+    "columns": [
+      "<strong>DIA</strong>",
+      "<strong>M-DIA</strong>",
+      "<strong>A-DIA</strong>",
+      "<strong>2 M-DIA</strong>"
+    ],
+    "data": [
+      {
+        "<strong>DIA</strong>": "Área de cultivo de uva, arándano, palta, esparrago y algodón.",
+        "<strong>M-DIA</strong>": "<s>Almacén temporal de materiales</s>",
+        "<strong>A-DIA</strong>": "Uva",
+        "<strong>2 M-DIA</strong>": "<em>Exclusión de terreno</em>"
+      },
+      {
+        "<strong>DIA</strong>": "<s>Almacén temporal materiales</s>",
+        "<strong>M-DIA</strong>": "<s>Almacén de servicios</s>",
+        "<strong>A-DIA</strong>": "Arándano",
+        "<strong>2 M-DIA</strong>": "Área recreativa"
+      },
+      {
+        "<strong>DIA</strong>": "Almacén de residuos sólidos.",
+        "<strong>M-DIA</strong>": "Almacén de residuos solidos",
+        "<strong>A-DIA</strong>": "<s>Comedores</s>",
+        "<strong>2 M-DIA</strong>": "Mejoramiento de oficinas"
+      },
+      {
+        "<strong>DIA</strong>": "Vías internas",
+        "<strong>M-DIA</strong>": "Vías internas",
+        "<strong>A-DIA</strong>": "<s>Dormitorios</s>",
+        "<strong>2 M-DIA</strong>": "Área de valorización y almacén de residuos sólidos"
+      },
+      {
+        "<strong>DIA</strong>": "Vías libres",
+        "<strong>M-DIA</strong>": "Vías libres",
+        "<strong>A-DIA</strong>": "<s>Tópico</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "Infraestructura de riego",
+        "<strong>M-DIA</strong>": "Infraestructura de riego.",
+        "<strong>A-DIA</strong>": "<s>Oficina administrativa</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "<s><u><strong>Packing</strong></u></s>",
+        "<strong>A-DIA</strong>": "<s>SS. HH</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "<s>Zona de selección</s>",
+        "<strong>A-DIA</strong>": "<s>Archivo</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "<s>Zona de empaque</s>",
+        "<strong>A-DIA</strong>": "<s>Estacionamiento</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "<s>Zona de paletizado</s>",
+        "<strong>A-DIA</strong>": "<s>Maestranza</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "<s>Zona de carga – despacho</s>",
+        "<strong>A-DIA</strong>": "<s>Mecánica y mantenimiento</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "<s>Vestidores</s>",
+        "<strong>A-DIA</strong>": "<s>Herramienta y equipos</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "<s>Oficinas administrativas</s>",
+        "<strong>A-DIA</strong>": "<s>Combustible</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "<s>Comedor</s>",
+        "<strong>A-DIA</strong>": "<s>Almacén de insumos</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "<s>Tópico</s>",
+        "<strong>A-DIA</strong>": "<s>Acopio</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "<s>Lactario</s>",
+        "<strong>A-DIA</strong>": "<s>Almacén de jabas y utensilios de cosecha</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Almacén general</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Almacén de jabas vacías</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Almacén de envases vacíos y residuos peligrosos.</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Estacionamiento de buses</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Almacén agroquímicos</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Residuos peligrosos</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Transformador</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Almacén de fertilizantes</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Comedor 2</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Patio de maquinarias, lavado y otros usos.</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Zona de EPP aplicación</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Reservorio 1</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "Reservorios 2, 3 y 4",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "Sistema de Riego",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "Almacén de reciclaje",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Estacionamiento</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "Almacén de residuos comunes",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "Áreas de filtrado",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Pozos subterráneos</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s><u><strong>Packing</strong></u></s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Zona de selección</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Zona de empaque</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Zona de paletizado</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Zona de carga</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Despacho y Vestidores</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Oficinas administrativas</s>",
+        "<strong>2 M-DIA</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "<s>Comedor</s>",
+        "<strong>2 M-DIA</strong>": ""
+      }
+    ]
+  },
+  "mapa": {
+    "perimetro": "/files/uf2/kmz/uf2-perimetro.kmz",
+    "layers": [
+      {
+        "id": "DIA",
+        "name": "DIA",
+        "color": "#ef4444",
+        "url": "/files/uf2/kmz/dia.kmz"
+      },
+      {
+        "id": "MDIA",
+        "name": "M-DIA",
+        "color": "#10b981",
+        "url": "/files/uf2/kmz/m-dia.kmz"
+      },
+      {
+        "id": "ADIA",
+        "name": "A-DIA",
+        "color": "#f59e0b",
+        "url": "/files/uf2/kmz/a-dia.kmz"
+      },
+      {
+        "id": "2MDIA",
+        "name": "2° M-DIA",
+        "color": "#3b82f6",
+        "url": "/files/uf2/kmz/2-m-dia.kmz",
+        "subButtons": [
+          {
+            "id": "2MDIA_SUB",
+            "name": "Componentes Cedidos",
+            "color": "#9ca3af",
+            "children": [
+              {
+                "id": "CED_AREA",
+                "name": "Área excluida",
+                "color": "#8b5cf6",
+                "url": "/files/uf2/kmz/exclusion/area-excluida.kmz"
+              },
+              {
+                "id": "CED_DIA",
+                "name": "DIA",
+                "color": "#ec4899",
+                "url": "/files/uf2/kmz/exclusion/dia.kmz"
+              },
+              {
+                "id": "CED_MDIA",
+                "name": "M-DIA",
+                "color": "#14b8a6",
+                "url": "/files/uf2/kmz/exclusion/m-dia.kmz"
+              },
+              {
+                "id": "CED_ADIA",
+                "name": "A-DIA",
+                "color": "#eab308",
+                "url": "/files/uf2/kmz/exclusion/a-dia.kmz"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
