@@ -95,197 +95,197 @@
       {
         "<strong>DIA</strong>": "Campamento",
         "<strong>M-DIA</strong>": "Almacén temporal de materiales.",
-        "<strong>2 M-DIA</strong>": "<u><strong>Cultivo</strong></u>",
+        "<strong>2 M-DIA</strong>": "<u><strong>Componentes Principales</strong></u>",
         "<strong>A-DIA</strong>": "Oficinas",
         "<strong>PAD</strong>": "Ampliación de PTARD"
       },
       {
         "<strong>DIA</strong>": "Oficinas administrativas",
         "<strong>M-DIA</strong>": "Almacén de servicios",
-        "<strong>2 M-DIA</strong>": "Uva",
+        "<strong>2 M-DIA</strong>": "Tajo Abierto",
         "<strong>A-DIA</strong>": "Almacén",
         "<strong>PAD</strong>": "Ampliación  Housing"
       },
       {
         "<strong>DIA</strong>": "Comedor",
         "<strong>M-DIA</strong>": "Almacén de residuos solidos",
-        "<strong>2 M-DIA</strong>": "Palto",
+        "<strong>2 M-DIA</strong>": "Botadero de Desmonte",
         "<strong>A-DIA</strong>": "Housing",
         "<strong>PAD</strong>": "Reubicación de Almacén de residuos peligrosos y envases vacíos"
       },
       {
         "<strong>DIA</strong>": "Área de mantenimiento",
         "<strong>M-DIA</strong>": "Vías internas",
-        "<strong>2 M-DIA</strong>": "Arándano",
+        "<strong>2 M-DIA</strong>": "Pad de Lixiviación",
         "<strong>A-DIA</strong>": "Reservorios (03)",
         "<strong>PAD</strong>": "PTAP"
       },
       {
         "<strong>DIA</strong>": "Reservorios (03)",
         "<strong>M-DIA</strong>": "Áreas libres",
-        "<strong>2 M-DIA</strong>": "Espárragos",
+        "<strong>2 M-DIA</strong>": "Depósito de Relaves",
         "<strong>A-DIA</strong>": "Patio de maquinarias",
         "<strong>PAD</strong>": "FIPE"
       },
       {
         "<strong>DIA</strong>": "Hidrante",
-        "<strong>M-DIA</strong>": "Infraestructura de riego",
-        "<strong>2 M-DIA</strong>": "<u><strong>Packing Uva y arándano</strong></u>",
-        "<strong>A-DIA</strong>": "Áreas de filtrado (03)",
+        "<strong>M-DIA</strong>": "Sistema de manejo de aguas de contacto",
+        "<strong>2 M-DIA</strong>": "<u><strong>Planta Concentradora</strong></u>",
+        "<strong>A-DIA</strong>": "Pozas de sedimentación (03)",
         "<strong>PAD</strong>": "Área de maquinaria"
       },
       {
-        "<strong>DIA</strong>": "Almacén de fertilizantes (03)",
-        "<strong>M-DIA</strong>": "Área de filtrado o Área de servidumbre de drenaje superficial",
-        "<strong>2 M-DIA</strong>": "Cámara y túneles de producto terminado",
+        "<strong>DIA</strong>": "Almacén de reactivos químicos (03)",
+        "<strong>M-DIA</strong>": "Canales de coronación y drenaje superficial",
+        "<strong>2 M-DIA</strong>": "Espesador de concentrados y filtros prensa",
         "<strong>A-DIA</strong>": "Área de mantenimiento de maquinarias",
         "<strong>PAD</strong>": "Área de almacén"
       },
       {
-        "<strong>DIA</strong>": "Infraestructura de riego",
-        "<strong>M-DIA</strong>": "<u><strong>Cultivo</strong></u>",
-        "<strong>2 M-DIA</strong>": "Cámaras y túneles de materia prima, nave 2",
-        "<strong>A-DIA</strong>": "Infraestructura de riego",
-        "<strong>PAD</strong>": "Cambio de cultivo a Arándano"
+        "<strong>DIA</strong>": "Sistema de manejo de aguas de contacto",
+        "<strong>M-DIA</strong>": "<u><strong>Componentes Principales</strong></u>",
+        "<strong>2 M-DIA</strong>": "Faja transportadora y chancadora secundaria",
+        "<strong>A-DIA</strong>": "Sistema de manejo de aguas de contacto",
+        "<strong>PAD</strong>": "Ampliación de Tajo Abierto y Botadero de Desmonte"
       },
       {
-        "<strong>DIA</strong>": "Caseta de riego",
-        "<strong>M-DIA</strong>": "Espárragos",
-        "<strong>2 M-DIA</strong>": "Gasificados",
+        "<strong>DIA</strong>": "Estación de bombeo de agua industrial",
+        "<strong>M-DIA</strong>": "Depósito de Relaves",
+        "<strong>2 M-DIA</strong>": "Planta de preparación de reactivos",
         "<strong>A-DIA</strong>": "Vías internas",
         "<strong>PAD</strong>": ""
       },
       {
-        "<strong>DIA</strong>": "Sistema de riego tecnificado",
-        "<strong>M-DIA</strong>": "Uva",
-        "<strong>2 M-DIA</strong>": "SADEMA",
+        "<strong>DIA</strong>": "Sistema de recirculación de agua industrial",
+        "<strong>M-DIA</strong>": "Tajo Abierto",
+        "<strong>2 M-DIA</strong>": "Sistema de monitoreo geotécnico e hidrogeológico",
         "<strong>A-DIA</strong>": "Almacén de residuos sólidos",
         "<strong>PAD</strong>": ""
       },
       {
-        "<strong>DIA</strong>": "<u><strong>Cultivo</strong></u>",
-        "<strong>M-DIA</strong>": "Arándanos",
-        "<strong>2 M-DIA</strong>": "Sala de proceso 3",
+        "<strong>DIA</strong>": "<u><strong>Componentes Principales</strong></u>",
+        "<strong>M-DIA</strong>": "Pad de Lixiviación",
+        "<strong>2 M-DIA</strong>": "Planta de beneficio - Circuito 3",
         "<strong>A-DIA</strong>": "Almacén de residuos peligrosos y envases vacíos.",
         "<strong>PAD</strong>": ""
       },
       {
-        "<strong>DIA</strong>": "Espárragos",
-        "<strong>M-DIA</strong>": "<u><strong>Packing</strong></u>",
-        "<strong>2 M-DIA</strong>": "Cámaras y túneles de materia prima, nave 3",
-        "<strong>A-DIA</strong>": "<u><strong>Cultivo</strong></u>",
+        "<strong>DIA</strong>": "Depósito de Relaves",
+        "<strong>M-DIA</strong>": "<u><strong>Planta de Procesamiento Mineral</strong></u>",
+        "<strong>2 M-DIA</strong>": "Circuito de flotación y remolienda",
+        "<strong>A-DIA</strong>": "<u><strong>Componentes Principales</strong></u>",
         "<strong>PAD</strong>": ""
       },
       {
-        "<strong>DIA</strong>": "Arándanos",
-        "<strong>M-DIA</strong>": "Nave climatizada",
-        "<strong>2 M-DIA</strong>": "Despacho 2",
-        "<strong>A-DIA</strong>": "Espárragos",
+        "<strong>DIA</strong>": "Pad de Lixiviación",
+        "<strong>M-DIA</strong>": "Nave de chancado primario y secundario",
+        "<strong>2 M-DIA</strong>": "Zona de despacho de concentrado",
+        "<strong>A-DIA</strong>": "Depósito de Relaves",
         "<strong>PAD</strong>": ""
       },
       {
-        "<strong>DIA</strong>": "Uvas",
-        "<strong>M-DIA</strong>": "Zona de túneles y cámaras",
-        "<strong>2 M-DIA</strong>": "<u><strong>Packing de espárrago</strong></u>",
-        "<strong>A-DIA</strong>": "Arándano",
+        "<strong>DIA</strong>": "Tajo Abierto",
+        "<strong>M-DIA</strong>": "Circuito de molienda y flotación",
+        "<strong>2 M-DIA</strong>": "<u><strong>Planta de Beneficio y Lixiviación</strong></u>",
+        "<strong>A-DIA</strong>": "Pad de Lixiviación",
         "<strong>PAD</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
-        "<strong>M-DIA</strong>": "Zona de recepción",
-        "<strong>2 M-DIA</strong>": "Hidrocoolers de materia prima",
-        "<strong>A-DIA</strong>": "Palto",
+        "<strong>M-DIA</strong>": "Tolva de gruesos y recepción de mineral",
+        "<strong>2 M-DIA</strong>": "Chancadora primaria y zarandas vibratorias",
+        "<strong>A-DIA</strong>": "Botadero de Desmonte",
         "<strong>PAD</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "Almacén de materiales",
-        "<strong>2 M-DIA</strong>": "Cámara de materia prima",
-        "<strong>A-DIA</strong>": "Uva",
+        "<strong>2 M-DIA</strong>": "Cancha de mineral (Stockpile)",
+        "<strong>A-DIA</strong>": "Tajo Abierto",
         "<strong>PAD</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "Servicios higiénicos",
-        "<strong>2 M-DIA</strong>": "Ampliación de sala de proceso",
-        "<strong>A-DIA</strong>": "<u><strong>Packing Uva y arándano</strong></u>",
+        "<strong>2 M-DIA</strong>": "Ampliación de planta concentradora",
+        "<strong>A-DIA</strong>": "<u><strong>Planta Concentradora</strong></u>",
         "<strong>PAD</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "Comedor",
-        "<strong>2 M-DIA</strong>": "Hidrocoolers de producto terminado",
-        "<strong>A-DIA</strong>": "Cámara y túneles de producto terminado",
+        "<strong>2 M-DIA</strong>": "Área de secado y almacenamiento de concentrado",
+        "<strong>A-DIA</strong>": "Espesador de concentrados y filtros prensa",
         "<strong>PAD</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
-        "<strong>M-DIA</strong>": "Oficinas producción y SENASA.",
-        "<strong>2 M-DIA</strong>": "Cámara de producto especial.",
-        "<strong>A-DIA</strong>": "Cámaras y túneles de materia prima, nave 2",
-        "<strong>PAD</strong>": ""
-      },
-      {
-        "<strong>DIA</strong>": "",
-        "<strong>M-DIA</strong>": "",
-        "<strong>2 M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "Gasificados",
+        "<strong>M-DIA</strong>": "Oficinas de operaciones mineras y laboratorio metalúrgico.",
+        "<strong>2 M-DIA</strong>": "Bóveda de fundición y refinación (Doré).",
+        "<strong>A-DIA</strong>": "Faja transportadora y chancadora secundaria",
         "<strong>PAD</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
         "<strong>2 M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "SADEMA",
+        "<strong>A-DIA</strong>": "Planta de preparación de reactivos",
         "<strong>PAD</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
         "<strong>2 M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "Sala de proceso 3",
+        "<strong>A-DIA</strong>": "Sistema de monitoreo geotécnico e hidrogeológico",
         "<strong>PAD</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
         "<strong>2 M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "Cámaras y túneles de materia prima, nave 3",
+        "<strong>A-DIA</strong>": "Planta de beneficio - Circuito 3",
         "<strong>PAD</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
         "<strong>2 M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "Despacho 2",
+        "<strong>A-DIA</strong>": "Circuito de flotación y remolienda",
         "<strong>PAD</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
         "<strong>2 M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "<u><strong>Packing de espárrago</strong></u>",
+        "<strong>A-DIA</strong>": "Zona de despacho de concentrado",
         "<strong>PAD</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
         "<strong>2 M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "Hidrocoolers de materia prima",
+        "<strong>A-DIA</strong>": "<u><strong>Planta de Beneficio y Lixiviación</strong></u>",
         "<strong>PAD</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
         "<strong>2 M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "Cámara de materia prima",
+        "<strong>A-DIA</strong>": "Chancadora primaria y zarandas vibratorias",
         "<strong>PAD</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
         "<strong>2 M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "Ampliación de sala de proceso",
+        "<strong>A-DIA</strong>": "Cancha de mineral (Stockpile)",
+        "<strong>PAD</strong>": ""
+      },
+      {
+        "<strong>DIA</strong>": "",
+        "<strong>M-DIA</strong>": "",
+        "<strong>2 M-DIA</strong>": "",
+        "<strong>A-DIA</strong>": "Ampliación de planta concentradora",
         "<strong>PAD</strong>": ""
       }
     ]

@@ -64,72 +64,72 @@
     "data": [
       {
         "<strong>EIA-sd</strong>": "Zona de estacionamiento",
-        "<strong>MEIA-sd</strong>": "Unidad Fiscalizable 3: Cultivo de arándano y palto",
-        "<strong>2°MEIA-sd</strong>": "Unidad Fiscalizable 3: Cultivo arándano"
+        "<strong>MEIA-sd</strong>": "Unidad Fiscalizable 3: Tajo Abierto Norte y Botadero de Desmonte",
+        "<strong>2°MEIA-sd</strong>": "Unidad Fiscalizable 3: Ampliación de Pad de Lixiviación"
       },
       {
         "<strong>EIA-sd</strong>": "Almacén de residuos",
-        "<strong>MEIA-sd</strong>": "B2a: Cultivo de maiz",
-        "<strong>2°MEIA-sd</strong>": "B2a: Cultivo Arándano"
+        "<strong>MEIA-sd</strong>": "Sector Norte: Tajo Abierto Sur y Stockpile",
+        "<strong>2°MEIA-sd</strong>": "Sector Norte: Pad de Lixiviación y Poza PLS"
       },
       {
         "<strong>EIA-sd</strong>": "SSHH y duchas residentes",
-        "<strong>MEIA-sd</strong>": "B2b: Cultivo de Stevia, maiz y limón",
-        "<strong>2°MEIA-sd</strong>": "B2b: Cultivo arándano"
+        "<strong>MEIA-sd</strong>": "Sector Sur: Depósito de Relaves y Botadero de Desmonte",
+        "<strong>2°MEIA-sd</strong>": "Sector Sur: Planta de Beneficio y Poza de Mayores Eventos"
       },
       {
         "<strong>EIA-sd</strong>": "Dormitorio residente",
-        "<strong>MEIA-sd</strong>": "Unidad Fiscalizable 3: Reservorio 1, 2 y 3",
-        "<strong>2°MEIA-sd</strong>": "Unidad Fiscalizable 3: Packing"
+        "<strong>MEIA-sd</strong>": "Unidad Fiscalizable 3: Pozas de agua industrial 1, 2 y 3",
+        "<strong>2°MEIA-sd</strong>": "Unidad Fiscalizable 3: Planta Concentradora"
       },
       {
         "<strong>EIA-sd</strong>": "Cocina - Comedor",
-        "<strong>MEIA-sd</strong>": "Unidad Fiscalizable 3: Pozos tubulares",
+        "<strong>MEIA-sd</strong>": "Unidad Fiscalizable 3: Pozos de monitoreo hidrogeológico",
         "<strong>2°MEIA-sd</strong>": "Unidad Fiscalizable 3: Almacén de residuos sólidos"
       },
       {
         "<strong>EIA-sd</strong>": "Caseta de vigilancia",
-        "<strong>MEIA-sd</strong>": "B2b: Almacén de residuos sólidos",
-        "<strong>2°MEIA-sd</strong>": "B2b: Campamento"
+        "<strong>MEIA-sd</strong>": "Sector Sur: Almacén de residuos sólidos",
+        "<strong>2°MEIA-sd</strong>": "Sector Sur: Campamento minero"
       },
       {
-        "<strong>EIA-sd</strong>": "Zona Agrícola",
-        "<strong>MEIA-sd</strong>": "B2b: Almacén de agroquímicos",
-        "<strong>2°MEIA-sd</strong>": "B2b: Patio de maniobras"
+        "<strong>EIA-sd</strong>": "Zona de Operaciones Mineras",
+        "<strong>MEIA-sd</strong>": "Sector Sur: Almacén de reactivos químicos",
+        "<strong>2°MEIA-sd</strong>": "Sector Sur: Patio de maniobras de volquetes"
       },
       {
-        "<strong>EIA-sd</strong>": "Zona avícola",
-        "<strong>MEIA-sd</strong>": "B2b: Álmacén de combustible",
-        "<strong>2°MEIA-sd</strong>": "B2b: Almacén de combustible"
+        "<strong>EIA-sd</strong>": "Zona de Planta de Beneficio",
+        "<strong>MEIA-sd</strong>": "Sector Sur: Almacén de combustible",
+        "<strong>2°MEIA-sd</strong>": "Sector Sur: Almacén de combustible"
       },
       {
-        "<strong>EIA-sd</strong>": "Planteles de ave",
-        "<strong>MEIA-sd</strong>": "B2b: Reservorio 4",
+        "<strong>EIA-sd</strong>": "Botadero de Desmonte y Depósito de Topsoil",
+        "<strong>MEIA-sd</strong>": "Sector Sur: Poza de agua industrial 4",
         "<strong>2°MEIA-sd</strong>": ""
       },
       {
-        "<strong>EIA-sd</strong>": "Unidad Fiscalizable 3: Cultivo de maiz",
-        "<strong>MEIA-sd</strong>": "B2b: Área de loza de depósito",
+        "<strong>EIA-sd</strong>": "Unidad Fiscalizable 3: Tajo Abierto y Cancha de Mineral",
+        "<strong>MEIA-sd</strong>": "Sector Sur: Losa de acopio de mineral",
         "<strong>2°MEIA-sd</strong>": ""
       },
       {
-        "<strong>EIA-sd</strong>": "B2a: Cultivo de maiz",
-        "<strong>MEIA-sd</strong>": "B2b: Área de mantenimiento de maquinaria",
+        "<strong>EIA-sd</strong>": "Sector Norte: Tajo Abierto Sur y Stockpile",
+        "<strong>MEIA-sd</strong>": "Sector Sur: Taller de mantenimiento de equipos pesados",
         "<strong>2°MEIA-sd</strong>": ""
       },
       {
-        "<strong>EIA-sd</strong>": "B2b: Cultivo de uva",
-        "<strong>MEIA-sd</strong>": "B2b: Residencia de trabajadores",
-        "<strong>2°MEIA-sd</strong>": ""
-      },
-      {
-        "<strong>EIA-sd</strong>": "",
-        "<strong>MEIA-sd</strong>": "B2b: Biodigestores",
+        "<strong>EIA-sd</strong>": "Sector Sur: Chancadora Primaria y Cancha de Mineral",
+        "<strong>MEIA-sd</strong>": "Sector Sur: Campamento de trabajadores",
         "<strong>2°MEIA-sd</strong>": ""
       },
       {
         "<strong>EIA-sd</strong>": "",
-        "<strong>MEIA-sd</strong>": "B2b: Pozos Tubulares",
+        "<strong>MEIA-sd</strong>": "Sector Sur: Sistema de biodigestores",
+        "<strong>2°MEIA-sd</strong>": ""
+      },
+      {
+        "<strong>EIA-sd</strong>": "",
+        "<strong>MEIA-sd</strong>": "Sector Sur: Pozos de monitoreo hidrogeológico",
         "<strong>2°MEIA-sd</strong>": ""
       }
     ]

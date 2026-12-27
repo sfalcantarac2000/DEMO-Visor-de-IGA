@@ -78,15 +78,15 @@
     ],
     "data": [
       {
-        "<strong>DIA</strong>": "Área de cultivo de uva, arándano, palta, esparrago y algodón.",
+        "<strong>DIA</strong>": "Tajo abierto, Botadero de desmonte, Pad de lixiviación y Depósito de relaves.",
         "<strong>M-DIA</strong>": "<s>Almacén temporal de materiales</s>",
-        "<strong>A-DIA</strong>": "Uva",
+        "<strong>A-DIA</strong>": "Tajo Abierto",
         "<strong>2 M-DIA</strong>": "<em>Exclusión de terreno</em>"
       },
       {
         "<strong>DIA</strong>": "<s>Almacén temporal materiales</s>",
         "<strong>M-DIA</strong>": "<s>Almacén de servicios</s>",
-        "<strong>A-DIA</strong>": "Arándano",
+        "<strong>A-DIA</strong>": "Pad de Lixiviación",
         "<strong>2 M-DIA</strong>": "Área recreativa"
       },
       {
@@ -108,38 +108,38 @@
         "<strong>2 M-DIA</strong>": ""
       },
       {
-        "<strong>DIA</strong>": "Infraestructura de riego",
-        "<strong>M-DIA</strong>": "Infraestructura de riego.",
+        "<strong>DIA</strong>": "Sistema de manejo de aguas de contacto",
+        "<strong>M-DIA</strong>": "Sistema de manejo de aguas de contacto.",
         "<strong>A-DIA</strong>": "<s>Oficina administrativa</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
-        "<strong>M-DIA</strong>": "<s><u><strong>Packing</strong></u></s>",
+        "<strong>M-DIA</strong>": "<s><u><strong>Planta de Procesamiento Mineral</strong></u></s>",
         "<strong>A-DIA</strong>": "<s>SS. HH</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
-        "<strong>M-DIA</strong>": "<s>Zona de selección</s>",
+        "<strong>M-DIA</strong>": "<s>Zona de chancado y clasificación</s>",
         "<strong>A-DIA</strong>": "<s>Archivo</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
-        "<strong>M-DIA</strong>": "<s>Zona de empaque</s>",
+        "<strong>M-DIA</strong>": "<s>Zona de espesamiento y filtrado</s>",
         "<strong>A-DIA</strong>": "<s>Estacionamiento</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
-        "<strong>M-DIA</strong>": "<s>Zona de paletizado</s>",
+        "<strong>M-DIA</strong>": "<s>Zona de almacenamiento de concentrado</s>",
         "<strong>A-DIA</strong>": "<s>Maestranza</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
-        "<strong>M-DIA</strong>": "<s>Zona de carga – despacho</s>",
+        "<strong>M-DIA</strong>": "<s>Zona de carga y despacho de mineral</s>",
         "<strong>A-DIA</strong>": "<s>Mecánica y mantenimiento</s>",
         "<strong>2 M-DIA</strong>": ""
       },
@@ -170,7 +170,7 @@
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "<s>Lactario</s>",
-        "<strong>A-DIA</strong>": "<s>Almacén de jabas y utensilios de cosecha</s>",
+        "<strong>A-DIA</strong>": "<s>Almacén de herramientas y repuestos mineros</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
@@ -182,7 +182,7 @@
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "<s>Almacén de jabas vacías</s>",
+        "<strong>A-DIA</strong>": "<s>Almacén de testigos de perforación (Core Shack)</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
@@ -200,7 +200,7 @@
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "<s>Almacén agroquímicos</s>",
+        "<strong>A-DIA</strong>": "<s>Almacén de reactivos e insumos químicos</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
@@ -218,7 +218,7 @@
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "<s>Almacén de fertilizantes</s>",
+        "<strong>A-DIA</strong>": "<s>Almacén de reactivos químicos</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
@@ -236,7 +236,7 @@
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "<s>Zona de EPP aplicación</s>",
+        "<strong>A-DIA</strong>": "<s>Zona de EPP y seguridad minera</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
@@ -254,7 +254,7 @@
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "Sistema de Riego",
+        "<strong>A-DIA</strong>": "Sistema de manejo de aguas de contacto",
         "<strong>2 M-DIA</strong>": ""
       },
       {
@@ -278,7 +278,7 @@
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "Áreas de filtrado",
+        "<strong>A-DIA</strong>": "Planta de tratamiento de aguas ácidas (PTAA)",
         "<strong>2 M-DIA</strong>": ""
       },
       {
@@ -290,31 +290,31 @@
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "<s><u><strong>Packing</strong></u></s>",
+        "<strong>A-DIA</strong>": "<s><u><strong>Planta de Procesamiento Mineral</strong></u></s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "<s>Zona de selección</s>",
+        "<strong>A-DIA</strong>": "<s>Zona de chancado y clasificación</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "<s>Zona de empaque</s>",
+        "<strong>A-DIA</strong>": "<s>Zona de espesamiento y filtrado</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "<s>Zona de paletizado</s>",
+        "<strong>A-DIA</strong>": "<s>Zona de almacenamiento de concentrado</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
         "<strong>DIA</strong>": "",
         "<strong>M-DIA</strong>": "",
-        "<strong>A-DIA</strong>": "<s>Zona de carga</s>",
+        "<strong>A-DIA</strong>": "<s>Zona de carga y despacho de mineral</s>",
         "<strong>2 M-DIA</strong>": ""
       },
       {
